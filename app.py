@@ -82,7 +82,7 @@ with tabs[1]:
     chart = alt.Chart(df.assign(cvss=df["cvss"].fillna(0))).mark_circle(opacity=0.7).encode(
         x=alt.X("cvss:Q", title="CVSS v3 base score (0 = none published)"),
         y=alt.Y("epss:Q", title="EPSS probability", scale=alt.Scale(type="symlog", constant=0.001)),
-        color=alt.Color("in_kev:N", title="In KEV"), tooltip=["cve", "title", "host", "cvss", "epss", "in_kev"]).properties(height=360)
+        color=alt.Color("in_kev:N", title="In CISA KEV", scale=alt.Scale(domain=[True, False], range=["#c0392b", "#9aa5b1"])), tooltip=["cve", "title", "host", "cvss", "epss", "in_kev"]).properties(height=360)
     st.altair_chart(chart, use_container_width=True)
     st.caption("Many high-CVSS findings have a tiny chance of being exploited, and some exploited ones score "
                "only medium on CVSS. That gap is why a CVSS-sorted queue wastes engineer time.")
@@ -113,7 +113,7 @@ with tabs[2]:
         with right:
             ex = pd.DataFrame(f["explain"])
             st.altair_chart(alt.Chart(ex).mark_bar().encode(
-                x=alt.X("contribution:Q", title="contribution to log-odds"), y=alt.Y("label:N", sort="-x", title=None),
+                x=alt.X("contribution:Q", title="contribution to log-odds"), y=alt.Y("label:N", sort="-x", title=None, axis=alt.Axis(labelLimit=280)),
                 color=alt.condition("datum.contribution > 0", alt.value("#c0392b"), alt.value("#2e86c1"))).properties(height=160),
                 use_container_width=True)
             st.caption("The three largest pushes on this score, from a logistic regression trained on other customers.")

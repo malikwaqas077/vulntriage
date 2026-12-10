@@ -4,7 +4,8 @@
 Built by Waqas Ahmad as a self-initiated demo for the De Montfort University × Redpalm Technology Services
 KTP (AI Research and Development Engineer, VMaaS Pro). It is not affiliated with or endorsed by either organisation.
 
-**Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net/vulntriage/
+**Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net/vulntriage/  
+**Walkthrough video (1:44):** https://github.com/malikwaqas077/vulntriage/releases/download/v0.1.0/VulnTriage_Demo_Waqas_Ahmad.mp4
 
 [![CI](https://github.com/malikwaqas077/vulntriage/actions/workflows/ci.yml/badge.svg)](https://github.com/malikwaqas077/vulntriage/actions/workflows/ci.yml)
 
