@@ -1,0 +1,107 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,First Seen
+146354,CVE-2026-55028,5.5,Medium,c03-firewall-00,tcp,0,Out-of-bounds read in Microsoft Office allows an unauthorized attacker to disclose information locally.,2026-10-06
+241943,CVE-2025-6230,5.3,Medium,c03-firewall-00,tcp,8443,A SQL injection vulnerability was reported in Lenovo Vantage that could allow a local attacker to modify the l,2026-11-13
+198490,CVE-2024-40583,9.1,Critical,c03-firewall-00,tcp,443,Pentaminds CuroVMS v2.0.1 was discovered to contain exposed credentials.,2026-09-18
+100167,CVE-2018-14345,7.5,High,c03-workstation-01,tcp,0,An issue was discovered in SDDM through 0.17.0,2026-10-01
+259808,CVE-2026-97229,10,Critical,c03-workstation-01,tcp,80,GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability,2026-09-24
+167938,CVE-2025-26054,5.4,Medium,c03-mail-02,tcp,22,"Infinxt iEdge 100 2.1.32 is vulnerable to Cross Site Scripting (XSS) via the ""Description"" field during LAN co",2026-10-02
+196386,CVE-2022-29303,9.8,Critical,c03-mail-02,tcp,3389,SolarView Compact Command Injection Vulnerability,2026-11-12
+100588,CVE-2025-23117,6.8,Medium,c03-mail-02,tcp,443,An Insufficient Firmware Update Validation vulnerability could allow an authenticated malicious actor with acc,2026-09-20
+106858,CVE-2026-1144,6.3,Medium,c03-mail-02,tcp,443,A vulnerability was detected in quickjs-ng quickjs up to 0.11.0,2026-10-01
+164650,CVE-2026-76504,9.8,Critical,c03-printer-03,tcp,22,Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,2026-09-15
+186466,CVE-2018-0767,5.3,Medium,c03-printer-03,tcp,8443,"Microsoft Edge in Microsoft Windows 10 1511, 1607, 1703, 1709, and Windows Server 2016 allows an attacker to o",2026-10-30
+201544,CVE-2026-98609,,None,c03-printer-03,tcp,0,"In the Linux kernel, the following vulnerability has been resolved:
+
+drm/virtio: fix object leak when drm_gem_",2026-10-28
+187893,CVE-2023-39456,7.5,High,c03-printer-03,tcp,25,Improper Input Validation vulnerability in Apache Traffic Server with malformed HTTP/2 frames.This issue affec,2026-10-10
+191962,CVE-2025-3179,7.3,High,c03-printer-03,tcp,8443,A vulnerability classified as critical has been found in projectworlds Online Doctor Appointment Booking Syste,2026-11-17
+202503,CVE-2026-128295,4.7,Medium,c03-printer-03,tcp,8443,Improper link resolution before file access ('link following') in Windows Error Reporting allows an authorized,2026-10-13
+231626,CVE-2025-48000,7.8,High,c03-printer-03,tcp,8443,Use after free in Windows Connected Devices Platform Service allows an authorized attacker to elevate privileg,2026-09-26
+160879,CVE-2020-8243,7.2,High,c03-printer-03,tcp,8443,Ivanti Pulse Connect Secure Code Execution Vulnerability,2026-10-13
+161547,CVE-2018-21255,4.3,Medium,c03-printer-03,tcp,3389,An issue was discovered in Mattermost Server before 5.1,2026-11-18
+182444,CVE-2018-14345,7.5,High,c03-printer-03,tcp,80,An issue was discovered in SDDM through 0.17.0,2026-11-14
+228659,CVE-2023-45085,3.2,Low,c03-printer-03,tcp,0,An issue exists in SoftIron HyperCloud where compute nodes may come online immediately without following the c,2026-11-17
+113555,CVE-2025-36221,5.3,Medium,c03-web-04,tcp,25,IBM Cloud Pak for Data System - Cyclops 11.3.0.2 through  Interim Fix 002 IBM Cloud Pak for Data System uses d,2026-11-18
+237241,CVE-2026-62690,7,High,c03-web-04,tcp,25,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Push No,2026-11-26
+232185,CVE-2018-19321,7.8,High,c03-web-04,tcp,80,GIGABYTE Multiple Products Privilege Escalation Vulnerability,2026-11-24
+191043,CVE-2022-36804,8.8,High,c03-web-04,tcp,445,Atlassian Bitbucket Server and Data Center Command Injection Vulnerability,2026-09-30
+198056,CVE-2019-20361,8.3,High,c03-web-04,tcp,0,"There was a flaw in the WordPress plugin, Email Subscribers & Newsletters before 4.3.1, that allowed SQL state",2026-10-24
+122576,CVE-2023-5343,4.8,Medium,c03-web-04,tcp,0,"The Popup box WordPress plugin before 3.7.9 does not sanitise and escape some of its settings, which could all",2026-11-01
+128128,CVE-2024-0801,7.5,High,c03-web-04,tcp,25,A denial of service vulnerability exists in Arcserve Unified Data Protection 9.2 and 8.1 in ASNative.dll.,2026-11-02
+183337,CVE-2021-39376,,None,c03-web-04,tcp,8443,Philips Healthcare Tasy Electronic Medical Record (EMR) 3.06 allows SQL injection via the CorCad_F2/executaCon,2026-09-18
+235133,CVE-2026-104658,7.8,High,c03-web-04,tcp,22,The Linux live-update apply helper (hmailserver-update) of Progressive Robot hMailServer 6.3.4 and 6.3.5 runs ,2026-10-27
+254485,CVE-2025-67475,,None,c03-domain-05,tcp,0,Improper Neutralization of Input During Web Page Generation (XSS or 'Cross-site Scripting') vulnerability in W,2026-10-30
+184057,CVE-2023-33226,8,High,c03-domain-05,tcp,443,The Network Configuration Manager was susceptible to a Directory Traversal Remote Code Execution Vulnerability,2026-09-14
+255308,CVE-2018-4064,7.1,High,c03-domain-05,tcp,8443,An exploitable unverified password change vulnerability exists in the ACEManager upload.cgi functionality of S,2026-09-20
+140516,CVE-2022-32572,9.9,Critical,c03-domain-05,tcp,0,An os command injection vulnerability exists in the aVideoEncoder wget functionality of WWBN AVideo 11.6 and d,2026-11-13
+112350,CVE-2023-32655,6.7,Medium,c03-domain-05,tcp,0,Path transversal in some Intel(R) NUC Kits & Mini PCs - NUC8i7HVK & NUC8HNK USB Type C power delivery controll,2026-11-08
+222147,CVE-2021-3695,,None,c03-domain-05,tcp,3389,A crafted 16-bit grayscale PNG image may lead to a out-of-bounds write in the heap area,2026-10-08
+258906,CVE-2022-48747,7.5,High,c03-domain-05,tcp,25,"In the Linux kernel, the following vulnerability has been resolved:
+
+block: Fix wrong offset in bio_truncate()",2026-09-28
+248246,CVE-2026-136582,7,High,c03-domain-05,tcp,3389,Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.,2026-09-25
+236841,CVE-2025-61117,7.5,High,c03-domain-05,tcp,443,"Senza: Keto & Fasting Android App version 2.10.15 (package name com.gl.senza), developed by Paul Itoi, contain",2026-09-26
+243986,CVE-2026-29189,8.1,High,c03-domain-05,tcp,3389,"SuiteCRM is an open-source, enterprise-ready Customer Relationship Management (CRM) software application",2026-10-25
+227817,CVE-2026-20127,10,Critical,c03-domain-05,tcp,80,Cisco Catalyst SD-WAN Controller and Manager Authentication Bypass Vulnerability,2026-10-26
+123130,CVE-2025-24907,6.8,Medium,c03-domain-05,tcp,0,"Overview 
+
+
+
+ 
+
+
+
+The product uses external input to construct a pathname that should be within a restricted d",2026-10-24
+149150,CVE-2020-16310,,None,c03-workstation-06,tcp,25,A division by zero vulnerability in dot24_print_page() in devices/gdevdm24.c of Artifex Software GhostScript v,2026-11-24
+232865,CVE-2024-23535,8.8,High,c03-workstation-06,tcp,445,A Path Traversal vulnerability in web component of Ivanti Avalanche before 6.4.3 allows a remote authenticated,2026-10-26
+239594,CVE-2026-24528,6.5,Medium,c03-workstation-06,tcp,22,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in pixelgra,2026-09-24
+196491,CVE-2026-82481,,None,c03-workstation-07,tcp,22,The cohttp package before 6.3.0 for OCaml allows directory traversal.,2026-11-06
+149889,CVE-2018-11820,5.5,Medium,c03-workstation-07,tcp,445,Use of non-time constant memcmp function creates side channel that leaks information and leads to cryptographi,2026-09-13
+259211,CVE-2026-18016,4.3,Medium,c03-workstation-07,tcp,22,Insufficient policy enforcement in Chrome for iOS in Google Chrome on iOS prior to 151.0.7922.72 allowed a rem,2026-09-30
+187087,CVE-2022-50017,,None,c03-workstation-07,tcp,22,"In the Linux kernel, the following vulnerability has been resolved:
+
+mips: cavium-octeon: Fix missing of_node_",2026-10-22
+126706,CVE-2025-2139,3.5,Low,c03-web-08,tcp,8443,"IBM Engineering Requirements Management Doors Next 7.0.2, 7.0.3, and 7.1 could allow an authenticated user on ",2026-11-25
+186008,CVE-2020-36699,4.3,Medium,c03-web-08,tcp,8443,The Quick Page/Post Redirect Plugin for WordPress is vulnerable to authorization bypass due to missing capabil,2026-10-07
+127710,CVE-2018-6640,9.8,Critical,c03-web-08,tcp,3389,A Heap Overflow (Remote Code Execution) issue was discovered in Design Science MathType 6.9c,2026-10-14
+101638,CVE-2026-126148,9.8,Critical,c03-backup-09,tcp,445,A improper neutralization of special elements used in an os command ('os command injection') vulnerability in ,2026-11-24
+112536,CVE-2023-36874,7.8,High,c03-backup-09,tcp,8443,Microsoft Windows Error Reporting Service Privilege Escalation Vulnerability,2026-09-23
+213505,CVE-2026-6973,7.2,High,c03-backup-09,tcp,3389,Ivanti Endpoint Manager Mobile (EPMM) Improper Input Validation Vulnerability,2026-09-14
+174605,CVE-2021-31649,,None,c03-backup-09,tcp,80,"In applications using jfinal 4.9.08 and below, there is a deserialization vulnerability when using redis,may b",2026-11-25
+161869,CVE-2026-129405,,None,c03-backup-09,tcp,8443,Joomla Extension - vi-solutions - Predictable and reusable email verification codes in Visforms extension 1.0.,2026-11-19
+195993,CVE-2026-43030,7.8,High,c03-backup-09,tcp,25,"In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Fix regsafe() for pointers to packet",2026-10-23
+254582,CVE-2023-30577,7.8,High,c03-backup-09,tcp,0,AMANDA (Advanced Maryland Automatic Network Disk Archiver) before tag-community-3.5.4 mishandles argument chec,2026-10-07
+196218,CVE-2022-0289,,None,c03-backup-09,tcp,8443,Use after free in Safe browsing in Google Chrome prior to 97.0.4692.99 allowed a remote attacker to potentiall,2026-09-21
+196964,CVE-2026-63081,5.4,Medium,c03-backup-09,tcp,0,Perfect Support Ticketing & Document Management System through 1.7 contains a stored cross-site scripting vuln,2026-10-04
+249293,CVE-2021-3426,5.7,Medium,c03-workstation-10,tcp,22,There's a flaw in Python 3's pydoc,2026-10-04
+155842,CVE-2020-0188,,None,c03-workstation-10,tcp,80,"In onCreatePermissionRequest of SettingsSliceProvider.java, there is a possible permissions bypass due to a Pe",2026-11-14
+229871,CVE-2018-2666,8.1,High,c03-workstation-11,tcp,8443,Vulnerability in the Oracle Hospitality Labor Management component of Oracle Hospitality Applications (subcomp,2026-10-27
+123889,CVE-2026-61094,7.2,High,c03-workstation-11,tcp,80,"Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication)",2026-09-22
+235014,CVE-2018-0767,5.3,Medium,c03-workstation-11,tcp,3389,"Microsoft Edge in Microsoft Windows 10 1511, 1607, 1703, 1709, and Windows Server 2016 allows an attacker to o",2026-10-04
+225105,CVE-2019-17127,,None,c03-workstation-11,tcp,445,A Stored Client Side Template Injection (CSTI) with Angular was discovered in the SolarWinds Orion Platform 20,2026-11-20
+102447,CVE-2026-45854,,None,c03-workstation-11,tcp,22,"In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: inside-secure/eip93 - unregister ",2026-09-16
+192337,CVE-2018-1022,7.5,High,c03-workstation-12,tcp,0,A remote code execution vulnerability exists in the way the scripting engine handles objects in memory in Micr,2026-10-04
+225377,CVE-2018-0173,8.6,High,c03-workstation-12,tcp,8443,Cisco IOS and IOS XE Software Improper Input Validation Vulnerability,2026-09-13
+167125,CVE-2024-23655,7.5,High,c03-workstation-12,tcp,22,Tuta is an encrypted email service,2026-11-02
+234863,CVE-2021-45382,9.8,Critical,c03-workstation-13,tcp,80,D-Link Multiple Routers Remote Code Execution Vulnerability,2026-10-17
+221936,CVE-2019-18655,,None,c03-workstation-13,tcp,443,File Sharing Wizard version 1.5.0 build 2008 is affected by a Structured Exception Handler based buffer overfl,2026-11-08
+172871,CVE-2026-68172,7.1,High,c03-workstation-13,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+arm64: make huge_ptep_get handled unalign",2026-11-10
+257326,CVE-2026-139223,,None,c03-workstation-14,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+nvme-fabrics: clear the poll map if no po",2026-09-28
+230990,CVE-2025-21377,6.5,Medium,c03-workstation-14,tcp,22,NTLM Hash Disclosure Spoofing Vulnerability,2026-10-27
+147391,CVE-2019-18655,,None,c03-workstation-14,tcp,443,File Sharing Wizard version 1.5.0 build 2008 is affected by a Structured Exception Handler based buffer overfl,2026-11-11
+212261,CVE-2025-69993,6.1,Medium,c03-remote-15,tcp,22,Leaflet versions up to and including 1.9.4 are vulnerable to Cross-Site Scripting (XSS) via the bindPopup() me,2026-10-26
+180497,CVE-2020-19769,,None,c03-remote-15,tcp,80,A lack of target address verification in the BurnMe() function of Rob The Bank 1.0 allows attackers to steal t,2026-10-28
+185264,CVE-2021-39376,,None,c03-remote-16,tcp,0,Philips Healthcare Tasy Electronic Medical Record (EMR) 3.06 allows SQL injection via the CorCad_F2/executaCon,2026-11-15
+215561,CVE-2025-3179,7.3,High,c03-remote-16,tcp,25,A vulnerability classified as critical has been found in projectworlds Online Doctor Appointment Booking Syste,2026-11-10
+165811,CVE-2026-57376,7.1,High,c03-remote-16,tcp,25,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Element ,2026-11-12
+112918,CVE-2023-48788,9.3,Critical,c03-remote-16,tcp,22,Fortinet FortiClient EMS SQL Injection Vulnerability,2026-09-30
+221392,CVE-2026-40715,7.8,High,c03-workstation-17,tcp,25,"Dell ThinOS 10, versions prior to ThinOS10 2602_10.0765, contain an Improper Access Control vulnerability",2026-09-28
+108672,CVE-2018-0151,9.8,Critical,c03-workstation-17,tcp,443,Cisco IOS Software and Cisco IOS XE Software Quality of Service Remote Code Execution Vulnerability,2026-10-03

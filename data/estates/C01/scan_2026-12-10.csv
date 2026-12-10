@@ -1,0 +1,142 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,First Seen
+100235,CVE-2025-2139,3.5,Low,c01-firewall-00,tcp,445,"IBM Engineering Requirements Management Doors Next 7.0.2, 7.0.3, and 7.1 could allow an authenticated user on ",2026-10-03
+258767,CVE-2024-35868,,None,c01-workstation-01,tcp,22,"In the Linux kernel, the following vulnerability has been resolved:
+
+smb: client: fix potential UAF in cifs_st",2026-11-06
+250568,CVE-2020-35730,6.1,Medium,c01-workstation-01,tcp,80,Roundcube Webmail Cross-Site Scripting (XSS) Vulnerability,2026-09-15
+220266,CVE-2023-53035,,None,c01-workstation-01,tcp,445,"In the Linux kernel, the following vulnerability has been resolved:
+
+nilfs2: fix kernel-infoleak in nilfs_ioct",2026-11-12
+221881,CVE-2021-24926,,None,c01-workstation-01,tcp,80,The Domain Check WordPress plugin before 1.0.17 does not sanitise and escape the domain parameter before outpu,2026-11-30
+184057,CVE-2021-27159,,None,c01-workstation-02,tcp,3389,An issue was discovered on FiberHome HG6245D devices through RP2613,2026-10-30
+143301,CVE-2021-22506,7.5,High,c01-workstation-02,tcp,443,Micro Focus Access Manager Information Leakage Vulnerability,2026-11-24
+148781,CVE-2022-3186,8.6,High,c01-workstation-02,tcp,80,Dataprobe iBoot-PDU FW versions prior to 1.42.06162022 contain a vulnerability where the affected product allo,2026-10-22
+245486,CVE-2020-3259,7.5,High,c01-workstation-03,tcp,0,Cisco ASA and FTD Information Disclosure Vulnerability,2026-10-07
+113153,CVE-2025-14112,6.4,Medium,c01-workstation-03,tcp,22,The Snillrik Restaurant plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'menu_style',2026-11-06
+238030,CVE-2026-61094,7.2,High,c01-workstation-03,tcp,3389,"Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication)",2026-11-21
+252076,CVE-2020-17094,5.5,Medium,c01-workstation-03,tcp,25,Windows Error Reporting Information Disclosure Vulnerability,2026-10-04
+192609,CVE-2026-23486,,None,c01-workstation-03,tcp,80,Blinko is an AI-powered card note-taking project,2026-10-24
+215806,CVE-2026-11259,4.3,Medium,c01-workstation-03,tcp,445,Insufficient validation of untrusted input in Cast in Google Chrome prior to 149.0.7827.53 allowed a remote at,2026-10-20
+127731,CVE-2024-31385,4.3,Medium,c01-workstation-03,tcp,443,Cross-Site Request Forgery (CSRF) vulnerability in Reservation Diary ReDi Restaurant Reservation.This issue af,2026-11-30
+124452,CVE-2026-107794,7.5,High,c01-firewall-04,tcp,445,"ExtUtils::Typemaps::STL::List versions before 1.07 for Perl allocate a 32 GiB array on an empty list.
+
+The OUT",2026-10-05
+136924,CVE-2024-23692,9.8,Critical,c01-firewall-04,tcp,3389,Rejetto HTTP File Server Improper Neutralization of Special Elements Used in a Template Engine Vulnerability,2026-12-08
+173722,CVE-2023-31465,,None,c01-firewall-04,tcp,22,An issue was discovered in FSMLabs TimeKeeper 8.0.17 through 8.0.28,2026-12-08
+154314,CVE-2023-22368,7.8,High,c01-printer-05,tcp,445,Untrusted search path vulnerability in ELECOM Camera Assistant 1.00 and QuickFileDealer Ver.1.2.1 and earlier ,2026-11-03
+129320,CVE-2020-17087,7.8,High,c01-printer-05,tcp,25,Microsoft Windows Kernel Privilege Escalation Vulnerability,2026-09-17
+114076,CVE-2026-64430,7.5,High,c01-printer-05,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+NTB: epf: Avoid calling pci_irq_vector() ",2026-10-09
+186246,CVE-2023-25194,8.8,High,c01-printer-05,tcp,443,"A possible security vulnerability has been identified in Apache Kafka Connect API.
+This requires access to a K",2026-11-30
+166338,CVE-2025-62042,6.5,Medium,c01-printer-05,tcp,80,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bastien ,2026-12-07
+237255,CVE-2023-3866,7.5,High,c01-workstation-06,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+ksmbd: validate session id and tree id in",2026-09-28
+249225,CVE-2024-24161,7.5,High,c01-workstation-06,tcp,3389,MRCMS 3.0 contains an Arbitrary File Read vulnerability in /admin/file/edit.do as the incoming path parameter ,2026-09-28
+148569,CVE-2023-28432,7.5,High,c01-workstation-06,tcp,3389,MinIO Information Disclosure Vulnerability,2026-11-08
+235539,CVE-2024-45216,9.8,Critical,c01-workstation-06,tcp,445,"Improper Authentication vulnerability in Apache Solr.
+
+Solr instances using the PKIAuthenticationPlugin, which",2026-10-28
+157003,CVE-2020-4006,9.1,Critical,c01-workstation-07,tcp,22,Multiple VMware Products Command Injection Vulnerability,2026-09-30
+149233,CVE-2022-20775,7.8,High,c01-workstation-08,tcp,8443,Cisco SD-WAN Path Traversal Vulnerability,2026-10-21
+200219,CVE-2023-5343,4.8,Medium,c01-workstation-08,tcp,8443,"The Popup box WordPress plugin before 3.7.9 does not sanitise and escape some of its settings, which could all",2026-11-09
+248608,CVE-2018-21255,4.3,Medium,c01-workstation-08,tcp,25,An issue was discovered in Mattermost Server before 5.1,2026-10-22
+193807,CVE-2019-1253,7.8,High,c01-workstation-08,tcp,25,Microsoft Windows AppX Deployment Server Privilege Escalation Vulnerability,2026-10-21
+175938,CVE-2026-2080,7.2,High,c01-workstation-08,tcp,8443,A vulnerability has been found in UTT HiPER 810 1.7.4-141218,2026-09-25
+183326,CVE-2026-23486,,None,c01-workstation-08,tcp,22,Blinko is an AI-powered card note-taking project,2026-11-28
+136553,CVE-2020-0188,,None,c01-workstation-09,tcp,22,"In onCreatePermissionRequest of SettingsSliceProvider.java, there is a possible permissions bypass due to a Pe",2026-11-26
+183187,CVE-2019-1454,,None,c01-workstation-09,tcp,0,An elevation of privilege vulnerability exists when the Windows User Profile Service (ProfSvc) improperly hand,2026-09-16
+201710,CVE-2026-43030,7.8,High,c01-workstation-09,tcp,8443,"In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Fix regsafe() for pointers to packet",2026-10-24
+242358,CVE-2025-27426,5.4,Medium,c01-workstation-09,tcp,0,Malicious websites utilizing a server-side redirect to an internal error page could result in a spoofed websit,2026-11-16
+148511,CVE-2024-28986,9.8,Critical,c01-workstation-09,tcp,443,SolarWinds Web Help Desk Deserialization of Untrusted Data Vulnerability,2026-12-08
+178562,CVE-2020-7246,,None,c01-workstation-10,tcp,80,A remote code execution (RCE) vulnerability exists in qdPM 9.1 and earlier,2026-11-01
+216993,CVE-2019-10368,,None,c01-workstation-10,tcp,0,A cross-site request forgery vulnerability in Jenkins JClouds Plugin 2.14 and earlier in BlobStoreProfile.Desc,2026-11-12
+169959,CVE-2021-24276,,None,c01-workstation-10,tcp,445,The Contact Form by Supsystic WordPress plugin before 1.7.15 did not sanitise the tab parameter of its options,2026-11-24
+203035,CVE-2024-35868,,None,c01-workstation-10,tcp,445,"In the Linux kernel, the following vulnerability has been resolved:
+
+smb: client: fix potential UAF in cifs_st",2026-09-25
+169385,CVE-2026-86969,7.5,High,c01-workstation-10,tcp,443,An out-of-bounds write was addressed with improved input validation,2026-11-07
+225156,CVE-2024-25906,4.3,Medium,c01-workstation-10,tcp,80,Authentication Bypass by Spoofing vulnerability in WP Happy Coders Comments Like Dislike allows Functionality ,2026-10-13
+111020,CVE-2026-91923,7.7,High,c01-workstation-10,tcp,445,KubeSphere through 4.1.3 contains a server-side request forgery vulnerability in the git credential verificati,2026-12-01
+101573,CVE-2018-1000038,7.8,High,c01-workstation-11,tcp,0,"In Artifex MuPDF 1.12.0 and earlier, a stack buffer overflow in function pdf_lookup_cmap_full in pdf/pdf-cmap.",2026-10-31
+208896,CVE-2024-4898,9.8,Critical,c01-workstation-11,tcp,445,The InstaWP Connect – 1-click WP Staging & Migration plugin for WordPress is vulnerable to arbitrary option up,2026-11-26
+154257,CVE-2025-11505,7.3,High,c01-workstation-11,tcp,80,A vulnerability was identified in PHPGurukul Beauty Parlour Management System 1.1,2026-12-10
+240956,CVE-2026-98609,,None,c01-workstation-11,tcp,443,"In the Linux kernel, the following vulnerability has been resolved:
+
+drm/virtio: fix object leak when drm_gem_",2026-11-28
+164764,CVE-2026-34908,10,Critical,c01-mail-12,tcp,443,Ubiquiti UniFi OS Improper Access Control Vulnerability,2026-10-13
+171807,CVE-2020-35730,6.1,Medium,c01-mail-12,tcp,22,Roundcube Webmail Cross-Site Scripting (XSS) Vulnerability,2026-11-12
+187219,CVE-2018-6640,9.8,Critical,c01-mail-12,tcp,22,A Heap Overflow (Remote Code Execution) issue was discovered in Design Science MathType 6.9c,2026-11-19
+207418,CVE-2022-27878,6.8,Medium,c01-mail-12,tcp,443,"On all versions of 16.1.x, 15.1.x, 14.1.x, 13.1.x, 12.1.x, and 11.6.x of F5 BIG-IP, and F5 BIG-IP Guided Confi",2026-10-26
+219105,CVE-2026-50268,1.9,Low,c01-mail-12,tcp,22,Steeltoe is an open source project that provides a collection of libraries that helps users build cloud-native,2026-12-05
+258975,CVE-2021-21551,8.8,High,c01-mail-12,tcp,80,Dell dbutil Driver Insufficient Access Control Vulnerability,2026-12-04
+107712,CVE-2025-69392,7.1,High,c01-file-13,tcp,443,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in itex iMo,2026-11-21
+171999,CVE-2024-9047,9.8,Critical,c01-file-13,tcp,443,"The WordPress File Upload plugin for WordPress is vulnerable to Path Traversal in all versions up to, and incl",2026-09-28
+244273,CVE-2019-1214,7.8,High,c01-file-13,tcp,80,Microsoft Windows Privilege Common Log File System (CLFS) Escalation Vulnerability,2026-12-06
+179657,CVE-2022-34387,6.4,Medium,c01-file-13,tcp,443,"
+
+
+Dell SupportAssist for Home PCs (version 3.11.4 and prior) and  SupportAssist for Business PCs (version 3.2",2026-12-06
+156153,CVE-2025-32497,7.1,High,c01-web-14,tcp,80,Cross-Site Request Forgery (CSRF) vulnerability in squiter Spoiler Block spoiler-block allows Stored XSS.This ,2026-09-17
+141443,CVE-2024-29822,9.6,Critical,c01-web-14,tcp,22,An unspecified SQL Injection vulnerability in Core server of Ivanti EPM 2022 SU5 and prior allows an unauthent,2026-10-28
+214001,CVE-2026-96012,9.9,Critical,c01-web-14,tcp,443,"IBM Db2 Mirror for i 7.4, 7.5, and 7.6 is vulnerable to privilege escalation",2026-10-14
+120764,CVE-2025-10173,2.7,Low,c01-web-14,tcp,80,The ShopEngine Elementor WooCommerce Builder Addon – All in One WooCommerce Solution plugin for WordPress is v,2026-11-01
+202939,CVE-2026-50268,1.9,Low,c01-workstation-15,tcp,3389,Steeltoe is an open source project that provides a collection of libraries that helps users build cloud-native,2026-09-28
+158754,CVE-2026-131676,8.8,High,c01-workstation-15,tcp,445,Heap-based buffer overflow in Windows Remote Desktop Services allows an authorized attacker to elevate privile,2026-09-28
+161777,CVE-2026-129405,,None,c01-workstation-15,tcp,443,Joomla Extension - vi-solutions - Predictable and reusable email verification codes in Visforms extension 1.0.,2026-11-19
+140278,CVE-2026-48694,8.1,High,c01-workstation-15,tcp,0,FastNetMon Community Edition through 1.2.9 contains a configuration injection vulnerability in the Juniper rou,2026-09-13
+240705,CVE-2026-69891,7,High,c01-workstation-15,tcp,25,Use after free in Windows Media allows an authorized attacker to elevate privileges locally.,2026-10-16
+218282,CVE-2026-40383,,None,c01-workstation-15,tcp,3389,An improper validation of user-supplied input leads to a local file inclusion vulnerability.,2026-10-03
+134483,CVE-2025-33073,8.8,High,c01-domain-16,tcp,443,Microsoft Windows SMB Client Improper Access Control Vulnerability,2026-11-10
+111164,CVE-2021-39376,,None,c01-domain-16,tcp,445,Philips Healthcare Tasy Electronic Medical Record (EMR) 3.06 allows SQL injection via the CorCad_F2/executaCon,2026-09-28
+228262,CVE-2024-21899,9.8,Critical,c01-domain-16,tcp,443,An improper authentication vulnerability has been reported to affect several QNAP operating system versions,2026-09-27
+120347,CVE-2022-48601,8.8,High,c01-domain-16,tcp,443,A SQL injection vulnerability exists in the “network print report” feature of the ScienceLogic SL1 that takes ,2026-10-24
+230229,CVE-2018-10739,5.5,Medium,c01-domain-16,tcp,3389,An issue was discovered in Shanghai 2345 Security Guard 3.7.0,2026-12-01
+214193,CVE-2022-30707,,None,c01-domain-16,tcp,3389,Violation of secure design principles exists in the communication of CAMS for HIS,2026-11-29
+170911,CVE-2022-50461,,None,c01-domain-17,tcp,3389,"In the Linux kernel, the following vulnerability has been resolved:
+
+net: ethernet: ti: am65-cpsw: Fix PM runt",2026-11-13
+202670,CVE-2022-28059,,None,c01-domain-17,tcp,22,Verydows v2.0 was discovered to contain an arbitrary file deletion vulnerability via \backend\database_control,2026-11-09
+158876,CVE-2025-32497,7.1,High,c01-workstation-18,tcp,22,Cross-Site Request Forgery (CSRF) vulnerability in squiter Spoiler Block spoiler-block allows Stored XSS.This ,2026-11-16
+145984,CVE-2020-11652,6.5,Medium,c01-workstation-18,tcp,3389,SaltStack Salt Path Traversal Vulnerability,2026-10-09
+179774,CVE-2022-0289,,None,c01-workstation-18,tcp,445,Use after free in Safe browsing in Google Chrome prior to 97.0.4692.99 allowed a remote attacker to potentiall,2026-12-05
+241668,CVE-2025-4659,5.3,Medium,c01-printer-19,tcp,3389,"The Integration for Salesforce and Contact Form 7, WPForms, Elementor, Formidable, Ninja Forms plugin for Word",2026-10-07
+207295,CVE-2026-21643,9.1,Critical,c01-printer-19,tcp,443,Fortinet FortiClient EMS SQL Injection Vulnerability,2026-09-20
+105365,CVE-2026-65904,4.7,Medium,c01-printer-19,tcp,22,DOMPurify before 3.4.4 fails to sanitize DOM elements passed via IN_PLACE mode when the element originates fro,2026-10-13
+147466,CVE-2018-0675,7.8,High,c01-printer-19,tcp,445,AttacheCase ver.3.3.0.0 and earlier allows an arbitrary script execution via unspecified vectors.,2026-10-05
+199652,CVE-2024-5452,9.8,Critical,c01-printer-19,tcp,80,A remote code execution (RCE) vulnerability exists in the lightning-ai/pytorch-lightning library version 2.2.1,2026-09-23
+125611,CVE-2022-21971,7.8,High,c01-printer-19,tcp,25,Microsoft Windows Runtime Remote Code Execution Vulnerability,2026-09-25
+188907,CVE-2021-46007,,None,c01-printer-19,tcp,0,totolink a3100r V5.9c.4577 is vulnerable to os command injection,2026-10-04
+258527,CVE-2025-6230,5.3,Medium,c01-printer-19,tcp,0,A SQL injection vulnerability was reported in Lenovo Vantage that could allow a local attacker to modify the l,2026-11-04
+126707,CVE-2021-22205,10,Critical,c01-printer-19,tcp,3389,GitLab Community and Enterprise Editions Remote Code Execution Vulnerability,2026-10-17
+220968,CVE-2026-97229,10,Critical,c01-printer-19,tcp,80,GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability,2026-12-07
+103122,CVE-2020-17094,5.5,Medium,c01-workstation-20,tcp,3389,Windows Error Reporting Information Disclosure Vulnerability,2026-09-30
+238447,CVE-2024-21320,6.5,Medium,c01-workstation-20,tcp,3389,Windows Themes Spoofing Vulnerability,2026-09-16
+114593,CVE-2026-99544,9.3,Critical,c01-workstation-21,tcp,8443,"In the Linux kernel, the following vulnerability has been resolved:
+
+Drivers: hv: vmbus: Bounds check the shar",2026-10-06
+142982,CVE-2023-39403,9.1,Critical,c01-workstation-21,tcp,22,Parameter verification vulnerability in the installd module,2026-11-23
+160507,CVE-2025-11505,7.3,High,c01-backup-22,tcp,443,A vulnerability was identified in PHPGurukul Beauty Parlour Management System 1.1,2026-09-25
+118197,CVE-2026-17502,8.6,High,c01-backup-22,tcp,443,"IBM i 7.6, 7.5, 7.4, and 7.3 could allow a remote attacker to cause a denial of service due to an out-of-bound",2026-10-30
+178562,CVE-2022-45942,8.8,High,c01-backup-22,tcp,22,A Remote Code Execution (RCE) vulnerability was found in includes/baijiacms/common.inc.php in baijiacms v4.,2026-10-12
+242361,CVE-2026-23489,9.1,Critical,c01-backup-22,tcp,0,Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms,2026-10-13
+100884,CVE-2026-43621,8.1,High,c01-backup-22,tcp,443,"Simple Machines Forum (SMF) through 2.1.7, fixed in commit 6f0dc61, contains an authorization state-confusion ",2026-09-16
+182802,CVE-2022-20585,7.8,High,c01-backup-22,tcp,443,"In valid_out_of_special_sec_dram_addr of drm_access_control.c, there is a possible EoP due to improper input v",2026-11-02
+195997,CVE-2022-25148,9.8,Critical,c01-backup-22,tcp,443,The WP Statistics WordPress plugin is vulnerable to SQL Injection due to insufficient escaping and parameteriz,2026-12-09
+254487,CVE-2026-55028,5.5,Medium,c01-backup-22,tcp,445,Out-of-bounds read in Microsoft Office allows an unauthorized attacker to disclose information locally.,2026-11-30
+184552,CVE-2022-29303,9.8,Critical,c01-workstation-23,tcp,0,SolarView Compact Command Injection Vulnerability,2026-10-26
+119430,CVE-2025-31086,7.1,High,c01-workstation-23,tcp,0,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WBW Plug,2026-10-10
+103875,CVE-2022-24361,7.8,High,c01-workstation-23,tcp,445,This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Re,2026-09-29
+170220,CVE-2020-16310,,None,c01-workstation-24,tcp,22,A division by zero vulnerability in dot24_print_page() in devices/gdevdm24.c of Artifex Software GhostScript v,2026-11-23
+159647,CVE-2025-8240,7.3,High,c01-workstation-24,tcp,22,"A vulnerability, which was classified as critical, has been found in code-projects Exam Form Submission 1.0",2026-09-13
+115422,CVE-2024-23535,8.8,High,c01-workstation-24,tcp,445,A Path Traversal vulnerability in web component of Ivanti Avalanche before 6.4.3 allows a remote authenticated,2026-09-30
+110490,CVE-2024-24919,8.6,High,c01-workstation-24,tcp,80,Check Point Quantum Security Gateways Information Disclosure Vulnerability,2026-12-09
+256334,CVE-2022-45942,8.8,High,c01-workstation-24,tcp,22,A Remote Code Execution (RCE) vulnerability was found in includes/baijiacms/common.inc.php in baijiacms v4.,2026-11-30
+143012,CVE-2020-7774,7.3,High,c01-workstation-25,tcp,8443,"The package y18n before 3.2.2, 4.0.1 and 5.0.5, is vulnerable to Prototype Pollution.",2026-10-31
+164576,CVE-2018-0675,7.8,High,c01-workstation-25,tcp,22,AttacheCase ver.3.3.0.0 and earlier allows an arbitrary script execution via unspecified vectors.,2026-11-17
+126431,CVE-2018-11065,2.7,Low,c01-workstation-25,tcp,445,"The WorkPoint component, which is embedded in all RSA Archer, versions 6.1.x, 6.2.x, 6.3.x prior to 6.3.0.7 an",2026-10-25
+100859,CVE-2022-20304,,None,c01-workstation-25,tcp,445,"In Content, there is a possible way to determinate the user's account due to side channel information disclosu",2026-11-10

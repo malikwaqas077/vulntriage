@@ -1,0 +1,11 @@
+streamlit>=1.40
+altair>=5
+pandas
+numpy
+scikit-learn
+fastapi>=0.115
+uvicorn
+httpx
+python-multipart
+anthropic
+pytest

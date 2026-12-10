@@ -1,0 +1,7 @@
+.venv
+.git
+data/raw
+results
+docs
+*.mp4
+.streamlit/secrets.toml

@@ -1,0 +1,11 @@
+{
+ "kev_catalog_version": "2026.12.09",
+ "kev_total": 1821,
+ "epss_header": "#model_version:v2026.06.15,score_date:2026-12-10T12:00:21Z",
+ "sampled_cves": 500,
+ "sampled_in_kev": 120,
+ "cve_records": 500,
+ "with_cvss_v3": 395,
+ "cvss_from_nvd": 35,
+ "sample_rule": "120 KEV CVEs (2018+), 80 non-KEV CVEs with EPSS > 0.1, 300 random non-KEV CVEs (2018+); seed 752"
+}

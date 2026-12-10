@@ -1,0 +1,109 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,First Seen
+252307,CVE-2018-20315,8.1,High,c06-firewall-00,tcp,443,"Foxit Reader before 9.5, and PhantomPDF before 8.3.10 and 9.x before 9.5, has a race condition that can cause ",2026-09-13
+107148,CVE-2022-29303,9.8,Critical,c06-firewall-00,tcp,22,SolarView Compact Command Injection Vulnerability,2026-11-05
+152955,CVE-2022-22265,5,Medium,c06-firewall-00,tcp,22,Samsung Mobile Devices Use-After-Free Vulnerability,2026-11-19
+207404,CVE-2026-96460,5.4,Medium,c06-firewall-00,tcp,80,A flaw was found in the token exchange mechanism of Keycloak,2026-10-14
+124525,CVE-2026-34910,10,Critical,c06-firewall-00,tcp,22,Ubiquiti UniFi OS Improper Input Validation Vulnerability,2026-10-13
+135558,CVE-2026-40600,8.1,High,c06-firewall-00,tcp,22,Chartbrew is an open-source web application that can connect directly to databases and APIs and use the data t,2026-11-11
+190576,CVE-2024-27076,,None,c06-firewall-00,tcp,25,"In the Linux kernel, the following vulnerability has been resolved:
+
+media: imx: csc/scaler: fix v4l2_ctrl_han",2026-10-12
+148753,CVE-2022-2863,,None,c06-workstation-01,tcp,3389,"The Migration, Backup, Staging WordPress plugin before 0.9.76 does not sanitise and validate a parameter befor",2026-09-13
+173804,CVE-2021-27606,7.5,High,c06-workstation-01,tcp,80,"SAP NetWeaver ABAP Server and ABAP Platform (Enqueue Server), versions - KRNL32NUC - 7.22,7.22EXT, KRNL64NUC -",2026-10-22
+209423,CVE-2022-32994,,None,c06-workstation-01,tcp,8443,Halo CMS v1.5.3 was discovered to contain an arbitrary file upload vulnerability via the component /api/admin/,2026-11-17
+208974,CVE-2026-105133,7.3,High,c06-workstation-01,tcp,443,Ahsay AhsayCBS Improper Authentication Vulnerability,2026-11-10
+104856,CVE-2020-15003,,None,c06-workstation-01,tcp,8443,OX App Suite through 7.10.3 allows Information Exposure because a user can obtain the IP address and User-Agen,2026-09-14
+127030,CVE-2021-39141,8.5,High,c06-workstation-01,tcp,8443,XStream is a simple library to serialize objects to XML and back again,2026-10-15
+202823,CVE-2025-65221,4.3,Medium,c06-workstation-01,tcp,22,Tenda AC21 V16.03.08.16 is vulnerable to Buffer Overflow via the list parameter of /goform/setPptpUserList.,2026-10-08
+100538,CVE-2026-107014,9.1,Critical,c06-workstation-02,tcp,0,Insecure permissions in Bander Notepad (bander.notepad) versionCode 12 allow unauthorized attackers to write a,2026-09-29
+237424,CVE-2020-17087,7.8,High,c06-workstation-02,tcp,22,Microsoft Windows Kernel Privilege Escalation Vulnerability,2026-09-30
+196728,CVE-2022-26923,8.8,High,c06-workstation-02,tcp,22,Microsoft Active Directory Domain Services Privilege Escalation Vulnerability,2026-10-22
+180170,CVE-2022-3186,8.6,High,c06-workstation-02,tcp,25,Dataprobe iBoot-PDU FW versions prior to 1.42.06162022 contain a vulnerability where the affected product allo,2026-10-24
+128953,CVE-2026-18016,4.3,Medium,c06-workstation-02,tcp,3389,Insufficient policy enforcement in Chrome for iOS in Google Chrome on iOS prior to 151.0.7922.72 allowed a rem,2026-11-17
+110863,CVE-2020-13167,,None,c06-workstation-02,tcp,80,Netsweeper through 6.4.3 allows unauthenticated remote code execution because webadmin/tools/unixlogin.php (wi,2026-09-17
+153193,CVE-2026-138315,4.3,Medium,c06-workstation-02,tcp,80,A vulnerability has been found in CodeAstro Student Management System 1.0.1,2026-11-05
+124524,CVE-2020-14644,9.8,Critical,c06-workstation-03,tcp,0,Oracle WebLogic Server Remote Code Execution Vulnerability,2026-11-18
+106462,CVE-2026-23486,,None,c06-workstation-03,tcp,22,Blinko is an AI-powered card note-taking project,2026-11-24
+201990,CVE-2025-23669,6.5,Medium,c06-workstation-03,tcp,80,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Nurul Am,2026-09-28
+228275,CVE-2019-0583,,None,c06-workstation-03,tcp,8443,A remote code execution vulnerability exists when the Windows Jet Database Engine improperly handles objects i,2026-10-29
+107017,CVE-2021-34527,8.8,High,c06-printer-04,tcp,3389,Microsoft Windows Print Spooler Remote Code Execution Vulnerability,2026-10-25
+126966,CVE-2023-5280,6.3,Medium,c06-printer-04,tcp,445,A vulnerability was found in SourceCodester Engineers Online Portal 1.0 and classified as critical,2026-10-07
+154145,CVE-2021-39376,,None,c06-printer-04,tcp,22,Philips Healthcare Tasy Electronic Medical Record (EMR) 3.06 allows SQL injection via the CorCad_F2/executaCon,2026-10-16
+238361,CVE-2024-1883,6.3,Medium,c06-printer-04,tcp,22,This is a reflected cross site scripting vulnerability in the PaperCut NG/MF application server,2026-10-05
+118026,CVE-2026-64430,7.5,High,c06-printer-04,tcp,445,"In the Linux kernel, the following vulnerability has been resolved:
+
+NTB: epf: Avoid calling pci_irq_vector() ",2026-10-10
+196427,CVE-2024-40583,9.1,Critical,c06-printer-04,tcp,25,Pentaminds CuroVMS v2.0.1 was discovered to contain exposed credentials.,2026-10-08
+132084,CVE-2026-16812,10,Critical,c06-printer-04,tcp,443,Arista VeloCloud Orchestrator On-Prem OS Command Injection Vulnerability,2026-11-06
+232660,CVE-2021-35994,7.8,High,c06-backup-05,tcp,0,Adobe After Effects version 18.2.1 (and earlier) is affected by an out-of-bounds Write vulnerability when pars,2026-11-13
+121879,CVE-2019-8060,,None,c06-backup-05,tcp,0,"Adobe Acrobat and Reader versions 2019.012.20035 and earlier, 2019.012.20035 and earlier, 2017.011.30142 and e",2026-11-03
+183080,CVE-2024-6043,7.3,High,c06-backup-05,tcp,8443,A vulnerability classified as critical has been found in SourceCodester Best House Rental Management System 1.,2026-09-24
+177781,CVE-2018-1000517,9.8,Critical,c06-backup-05,tcp,0,BusyBox project BusyBox wget version prior to commit 8e2174e9bd836e53c8b9c6e00d1bc6e2a718686e contains a Buffe,2026-10-07
+109031,CVE-2026-102253,7.5,High,c06-backup-05,tcp,443,iperf3 versions prior to 3.22 contains a denial of service vulnerability that allows unauthenticated remote at,2026-09-18
+102275,CVE-2024-29811,6.5,Medium,c06-backup-05,tcp,25,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in SoftLab ,2026-10-20
+139955,CVE-2021-39141,8.5,High,c06-workstation-06,tcp,22,XStream is a simple library to serialize objects to XML and back again,2026-09-17
+245305,CVE-2025-67598,4.3,Medium,c06-workstation-06,tcp,8443,Cross-Site Request Forgery (CSRF) vulnerability in PSM Plugins SupportCandy supportcandy allows Cross Site Req,2026-10-31
+242348,CVE-2022-25148,9.8,Critical,c06-workstation-07,tcp,0,The WP Statistics WordPress plugin is vulnerable to SQL Injection due to insufficient escaping and parameteriz,2026-09-19
+248890,CVE-2026-143694,,None,c06-workstation-07,tcp,22,"In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Fix reads past an enum in prints of ",2026-10-19
+158595,CVE-2026-98409,,None,c06-workstation-08,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+watchdog: rtd119x: Avoid division by zero",2026-10-01
+185076,CVE-2024-51907,6.5,Medium,c06-workstation-08,tcp,445,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codemens,2026-10-18
+127239,CVE-2026-72853,7.6,High,c06-workstation-08,tcp,80,Budibase before 3.40.0 contains a SQL injection vulnerability in the Oracle datasource connector's post-write ,2026-09-30
+111219,CVE-2024-29811,6.5,Medium,c06-workstation-08,tcp,80,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in SoftLab ,2026-10-25
+245252,CVE-2020-36048,,None,c06-workstation-08,tcp,443,Engine.IO before 4.0.0 allows attackers to cause a denial of service (resource consumption) via a POST request,2026-11-06
+128649,CVE-2026-107794,7.5,High,c06-workstation-08,tcp,80,"ExtUtils::Typemaps::STL::List versions before 1.07 for Perl allocate a 32 GiB array on an empty list.
+
+The OUT",2026-10-28
+103624,CVE-2025-48000,7.8,High,c06-workstation-08,tcp,3389,Use after free in Windows Connected Devices Platform Service allows an authorized attacker to elevate privileg,2026-09-30
+180158,CVE-2022-20775,7.8,High,c06-workstation-08,tcp,0,Cisco SD-WAN Path Traversal Vulnerability,2026-10-17
+219248,CVE-2026-48694,8.1,High,c06-printer-09,tcp,445,FastNetMon Community Edition through 1.2.9 contains a configuration injection vulnerability in the Juniper rou,2026-10-10
+110961,CVE-2022-27878,6.8,Medium,c06-printer-09,tcp,445,"On all versions of 16.1.x, 15.1.x, 14.1.x, 13.1.x, 12.1.x, and 11.6.x of F5 BIG-IP, and F5 BIG-IP Guided Confi",2026-11-09
+134242,CVE-2022-26923,8.8,High,c06-printer-09,tcp,0,Microsoft Active Directory Domain Services Privilege Escalation Vulnerability,2026-10-06
+235292,CVE-2022-20585,7.8,High,c06-printer-09,tcp,443,"In valid_out_of_special_sec_dram_addr of drm_access_control.c, there is a possible EoP due to improper input v",2026-09-23
+245041,CVE-2023-22676,3.1,Low,c06-workstation-10,tcp,25,Missing Authorization vulnerability in Anders Thorborg.This issue affects Anders Thorborg: from n/a through 1.,2026-11-17
+228150,CVE-2025-31720,4.3,Medium,c06-workstation-10,tcp,22,"A missing permission check in Jenkins 2.503 and earlier, LTS 2.492.2 and earlier allows attackers with Compute",2026-10-01
+141648,CVE-2024-0801,7.5,High,c06-finance-11,tcp,443,A denial of service vulnerability exists in Arcserve Unified Data Protection 9.2 and 8.1 in ASNative.dll.,2026-10-10
+238227,CVE-2026-20990,,None,c06-finance-11,tcp,3389,Improper export of android application components in Secure Folder prior to SMR Mar-2026 Release 1 allows loca,2026-11-08
+250238,CVE-2022-50764,,None,c06-finance-11,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6/sit: use DEV_STATS_INC() to avoid da",2026-10-16
+204477,CVE-2024-31995,4.3,Medium,c06-finance-11,tcp,25,`@digitalbazaar/zcap` provides JavaScript reference implementation for Authorization Capabilities,2026-09-26
+249732,CVE-2026-21022,,None,c06-finance-11,tcp,8443,Improper handling of insufficient permissions in Routines prior to SMR May-2026 Release 1 allows local attacke,2026-11-25
+167205,CVE-2024-26169,7.8,High,c06-finance-11,tcp,80,Microsoft Windows Error Reporting Service Improper Privilege Management Vulnerability,2026-11-19
+188255,CVE-2024-30018,7.8,High,c06-workstation-12,tcp,80,Windows Kernel Elevation of Privilege Vulnerability,2026-10-24
+130631,CVE-2024-21320,6.5,Medium,c06-workstation-12,tcp,3389,Windows Themes Spoofing Vulnerability,2026-10-27
+214886,CVE-2023-22676,3.1,Low,c06-workstation-12,tcp,445,Missing Authorization vulnerability in Anders Thorborg.This issue affects Anders Thorborg: from n/a through 1.,2026-09-15
+138342,CVE-2019-1378,,None,c06-workstation-12,tcp,3389,An elevation of privilege vulnerability exists in Windows 10 Update Assistant in the way it handles permission,2026-10-27
+221888,CVE-2021-20677,,None,c06-workstation-12,tcp,3389,"UNIVERGE Aspire series PBX (UNIVERGE Aspire WX from 1.00 to 3.51, UNIVERGE Aspire UX from 1.00 to 9.70, UNIVER",2026-09-19
+168868,CVE-2024-9727,7.8,High,c06-workstation-12,tcp,443,Trimble SketchUp Viewer SKP File Parsing Use-After-Free Remote Code Execution Vulnerability,2026-09-13
+240413,CVE-2018-6640,9.8,Critical,c06-workstation-12,tcp,3389,A Heap Overflow (Remote Code Execution) issue was discovered in Design Science MathType 6.9c,2026-10-19
+243445,CVE-2026-76504,9.8,Critical,c06-finance-13,tcp,443,Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability,2026-10-30
+203884,CVE-2026-145088,8.1,High,c06-finance-13,tcp,80,Snipe-IT from 8.8.0 before 8.8.1 contains an authentication bypass vulnerability in the OIDC API bearer-token ,2026-10-11
+105400,CVE-2022-20304,,None,c06-finance-13,tcp,8443,"In Content, there is a possible way to determinate the user's account due to side channel information disclosu",2026-10-08
+198427,CVE-2021-21642,,None,c06-workstation-14,tcp,80,Jenkins Config File Provider Plugin 3.7.0 and earlier does not configure its XML parser to prevent XML externa,2026-10-23
+126747,CVE-2022-24361,7.8,High,c06-workstation-14,tcp,0,This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Re,2026-10-25
+108102,CVE-2023-30577,7.8,High,c06-workstation-14,tcp,80,AMANDA (Advanced Maryland Automatic Network Disk Archiver) before tag-community-3.5.4 mishandles argument chec,2026-09-29
+118028,CVE-2021-45382,9.8,Critical,c06-workstation-14,tcp,22,D-Link Multiple Routers Remote Code Execution Vulnerability,2026-11-25
+128991,CVE-2021-45382,9.8,Critical,c06-workstation-15,tcp,0,D-Link Multiple Routers Remote Code Execution Vulnerability,2026-10-27
+130692,CVE-2026-40395,4,Medium,c06-workstation-15,tcp,3389,"Varnish Enterprise before 6.0.16r12 allows a ""workspace overflow"" denial of service (daemon panic) for shared ",2026-09-27
+171566,CVE-2026-11259,4.3,Medium,c06-workstation-15,tcp,80,Insufficient validation of untrusted input in Cast in Google Chrome prior to 149.0.7827.53 allowed a remote at,2026-10-19
+141064,CVE-2026-145322,5.5,Medium,c06-printer-16,tcp,0,Out-of-bounds read in Windows Remote POS Driver allows an authorized attacker to disclose information locally.,2026-11-21
+168095,CVE-2025-10173,2.7,Low,c06-printer-16,tcp,443,The ShopEngine Elementor WooCommerce Builder Addon – All in One WooCommerce Solution plugin for WordPress is v,2026-10-31
+133276,CVE-2022-1686,,None,c06-printer-16,tcp,445,The Five Minute Webshop WordPress plugin through 1.3.2 does not sanitise and escape the id parameter before us,2026-11-20
+104617,CVE-2025-6230,5.3,Medium,c06-firewall-17,tcp,8443,A SQL injection vulnerability was reported in Lenovo Vantage that could allow a local attacker to modify the l,2026-09-28
+255174,CVE-2024-0801,7.5,High,c06-firewall-17,tcp,445,A denial of service vulnerability exists in Arcserve Unified Data Protection 9.2 and 8.1 in ASNative.dll.,2026-09-15
+214758,CVE-2026-83830,7.8,High,c06-firewall-17,tcp,80,Heap-based buffer overflow in Windows COM+ Event System Service allows an authorized attacker to elevate privi,2026-09-30
+185206,CVE-2026-17502,8.6,High,c06-file-18,tcp,8443,"IBM i 7.6, 7.5, 7.4, and 7.3 could allow a remote attacker to cause a denial of service due to an out-of-bound",2026-10-26
+243739,CVE-2021-46007,,None,c06-file-18,tcp,8443,totolink a3100r V5.9c.4577 is vulnerable to os command injection,2026-10-27
+202932,CVE-2024-31385,4.3,Medium,c06-file-18,tcp,8443,Cross-Site Request Forgery (CSRF) vulnerability in Reservation Diary ReDi Restaurant Reservation.This issue af,2026-11-18
+108957,CVE-2025-36221,5.3,Medium,c06-file-18,tcp,80,IBM Cloud Pak for Data System - Cyclops 11.3.0.2 through  Interim Fix 002 IBM Cloud Pak for Data System uses d,2026-10-12
+150006,CVE-2026-43030,7.8,High,c06-file-18,tcp,80,"In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Fix regsafe() for pointers to packet",2026-10-19
+165188,CVE-2022-48747,7.5,High,c06-workstation-19,tcp,445,"In the Linux kernel, the following vulnerability has been resolved:
+
+block: Fix wrong offset in bio_truncate()",2026-10-09
+134953,CVE-2019-13568,,None,c06-workstation-19,tcp,25,CImg through 2.6.7 has a heap-based buffer overflow in _load_bmp in CImg.h because of erroneous memory allocat,2026-11-07
